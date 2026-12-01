@@ -2,9 +2,9 @@
 <h1 align="center">POLARIS</h1>
 <p align="center"><strong>A space for your agents.</strong></p>
 <p align="center">Codex 与 DeepSeek Harness 的原生 macOS 工作空间。</p>
-<p align="center"><a href="https://github.com/Arika1415/Polaris-Releases/releases/download/v1.17.3/Polaris-1.17.3-106-arm64-release.dmg"><img src="assets/download-macos.svg" width="258" height="46" alt="Download Polaris 1.17.3 for macOS Apple Silicon"></a></p>
-<p align="center"><sub>1.17.3（106）预览版 · Apple Silicon · macOS 13.0+</sub></p>
-<p align="center"><a href="docs/GETTING_STARTED.zh-CN.md">完整操作指南</a> · <a href="#quick-start">快速开始</a> · <a href="https://github.com/Arika1415/Polaris-Releases/releases/tag/v1.17.3">本版下载与更新说明</a> · <a href="#compatibility">支持范围</a></p>
+<p align="center"><a href="https://github.com/Arika1415/Polaris-Releases/releases/download/v1.17.13/Polaris-1.17.13-116-arm64-release.dmg"><img src="assets/download-macos.svg" width="258" height="46" alt="Download Polaris 1.17.13 for macOS Apple Silicon"></a></p>
+<p align="center"><sub>1.17.13（116）预览版 · Apple Silicon · macOS 13.0+</sub></p>
+<p align="center"><a href="docs/GETTING_STARTED.zh-CN.md">完整操作指南</a> · <a href="#quick-start">快速开始</a> · <a href="https://github.com/Arika1415/Polaris-Releases/releases/tag/v1.17.13">本版下载与更新说明</a> · <a href="#compatibility">支持范围</a></p>
 
 Polaris brings your local agents, projects, conversations and handoffs into one native Mac workspace. Open it from the floating orb, follow the work, then fold it away while tasks continue.
 
@@ -12,10 +12,11 @@ Polaris brings your local agents, projects, conversations and handoffs into one 
 
 ## Why Polaris · 产品特色
 
-- **专注于当前项目。** 原生macOS全屏Space、纯黑阅读界面、轻字重与逐字渐入，保留历史、底部输入、模型选择和运行任务。原生全屏支持系统桌面切换；Polaris也可从程序坞正常退出。
+- **专注于当前项目。** 当前桌面上的纯黑阅读界面、轻字重与逐字渐入，保留历史、底部输入、模型选择和运行任务。黑色扩展与淡入淡出由Polaris管理，不创建独立macOS全屏Space；可从程序坞正常退出。
 - **两个 Agent，各自工作。** Codex 与 DSH 保持独立连接，可分别执行任务；会话和模型按品牌隔离。绿色与蓝色主题让当前 Agent 清晰可辨。
 - **接棒带上成果。** 整理并审阅交接包，明确接收 Agent、项目和文件清单，复制并校验成果；接收方核对、用户确认后才继续并归档来源。
 - **图片留在上下文中。** 输入区与消息缩略图、点击放大、缩放与历史查看；支持的生成结果保存在本机，保持原生输入和聊天排版。
+- **本地图示，直接交互。** Agent输出的本地HTML可在聊天卡片中打开隔离预览；图片与图示预览支持独立拖动和关闭，后台回复不反复唤起窗口。
 - **原生输入，持续阅读。** 保留 macOS 文本编辑和输入法，查看流式回复、任务进度与工具过程；浏览历史时保持阅读位置，可选择跟随新消息。
 - **项目与规则有边界。** 项目可改名、备注、归档和恢复；全局规则与项目补充规则明确确认，并保留消息对应的规则版本。
 - **桌面上轻一点。** 悬浮球可拖动、贴边、悬停预览和点击恢复，面板按需展开。GitHub 在线更新负责下载、校验和安装。
@@ -57,7 +58,7 @@ Polaris 自身不向自有服务器上传聊天、项目或图片。通过 Agent
 <a id="quick-start"></a>
 ## Quick start · 快速开始
 
-1. 下载 [Polaris-1.17.3-106-arm64-release.dmg](https://github.com/Arika1415/Polaris-Releases/releases/download/v1.17.3/Polaris-1.17.3-106-arm64-release.dmg)，将应用复制到 Applications。不要把 Source code ZIP 当成安装包。
+1. 下载 [Polaris-1.17.13-116-arm64-release.dmg](https://github.com/Arika1415/Polaris-Releases/releases/download/v1.17.13/Polaris-1.17.13-116-arm64-release.dmg)，将应用复制到 Applications。不要把 Source code ZIP 当成安装包。
 2. 安装并配置你选择的本机 Codex 或 DeepSeek Harness，完成该 Agent 自己的登录或服务配置。
 3. 启动 Polaris，按首次部署引导检查环境、选择 Agent 并验证连接。
 4. 点击悬浮球展开面板，选择工作目录、输入任务并发送。已有项目可在项目卡片或“全部记录”中继续。
@@ -69,16 +70,16 @@ English: download the DMG, copy Polaris to Applications, configure a local Codex
 
 ## Updated together · 与本机功能一致
 
-1.16.0发布包含此前未公开的成果文件交付和聊天图片功能。公开DMG已通过无需GitHub登录的链接回下载，SHA-256与上传原件一致；本机应用副本经过相同的剔除调试符号和签名步骤后，39个文件与下载件完全一致。原始开发安装的调试符号／签名哈希可能不同，功能代码与运行资源一致。
+1.17.13同步窗口交互、专注模式退出、Codex／DSH连接状态、项目规则引导及本地HTML预览。首次部署、规则与权限、交接等基础窗口保持原来的设计；独立窗口扩展仅用于图片与图示预览，主面板收起时释放预览，避免后台刷新弹回。
 
-真实镜像安装、精确回滚、公开更新API与下载校验，以及图片、成果交付和双语言检查已通过。不同电脑仍需配置自己的Agent、模型账号与macOS权限；这些本地状态不会随安装包分发。
+公开DMG通过无需GitHub登录的链接回下载，SHA-256与上传原件一致；本机构建副本经过相同剔除调试符号与签名处理后，39个文件与发布镜像一致。真实镜像安装、精确回滚及在线更新下载校验通过。原始开发安装的符号／签名哈希可以不同；不同电脑的Agent账号、模型与系统权限仍需各自配置。
 
 <a id="compatibility"></a>
 ## Compatibility · 支持范围
 
 | 平台／能力 | 当前状态 |
 |---|---|
-| macOS · Apple Silicon（M系列） | **1.17.3（106）公开预览**，最低编译目标macOS 13.0；13.6.7实机待验收 |
+| macOS · Apple Silicon（M系列） | **1.17.13（116）公开预览**，最低编译目标macOS 13.0；13.6.7实机待验收 |
 | macOS · Intel | 尚无已验收安装包 |
 | Windows | 实验原型，尚未达到验收标准，不在本次公开包内 |
 | Codex | 本机检测、会话、流式回复、执行过程、停止、模型选择、支持的图片与附件 |
@@ -93,10 +94,10 @@ English: download the DMG, copy Polaris to Applications, configure a local Codex
 
 1.10.43及更早版本需手动安装新版一次；升级后可继续在线更新。下载公开包不需要GitHub账号。
 
-需要手动校验时，将DMG和[同名.sha256](https://github.com/Arika1415/Polaris-Releases/releases/download/v1.17.3/Polaris-1.17.3-106-arm64-release.dmg.sha256)放在同一目录执行：
+需要手动校验时，将DMG和[同名.sha256](https://github.com/Arika1415/Polaris-Releases/releases/download/v1.17.13/Polaris-1.17.13-116-arm64-release.dmg.sha256)放在同一目录执行：
 
 ```sh
-shasum -a 256 -c Polaris-1.17.3-106-arm64-release.dmg.sha256
+shasum -a 256 -c Polaris-1.17.13-116-arm64-release.dmg.sha256
 ```
 
-[本版发行说明](https://github.com/Arika1415/Polaris-Releases/releases/tag/v1.17.3) · [历史版本](https://github.com/Arika1415/Polaris-Releases/releases)
+[本版发行说明](https://github.com/Arika1415/Polaris-Releases/releases/tag/v1.17.13) · [历史版本](https://github.com/Arika1415/Polaris-Releases/releases)
