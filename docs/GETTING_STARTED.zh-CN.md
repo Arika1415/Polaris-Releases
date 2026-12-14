@@ -1,11 +1,11 @@
 # Polaris 操作指南
 
-适用于 **Polaris 1.17.13（116）macOS公开预览版**。返回[产品介绍与动图](../README.md)。
+适用于 **Polaris 1.17.17（120）macOS公开预览版**。返回[产品介绍与动图](../README.md)。
 
 ## 1. 下载和安装
 
-- 当前发布包适用于Apple Silicon（M系列Mac），最低编译目标macOS 13.0。macOS 13.6.7、Intel与Windows没有完成对应实机验收，不能把本包当作这些平台的正式验收版。
-- 从[本版Release](https://github.com/Arika1415/Polaris-Releases/releases/tag/v1.17.13)下载 `Polaris-1.17.13-116-arm64-release.dmg`，打开后将Polaris.app拖到Applications。不要直接长期运行镜像里的应用，也不要下载Source code ZIP代替安装包。
+- 当前发布包适用于Apple Silicon（M系列Mac），最低编译目标macOS 13.0。macOS 13 已有实机通过反馈。Intel 与 Windows 暂无已验收的公开安装包。
+- 从[本版Release](https://github.com/Arika1415/Polaris-Releases/releases/tag/v1.17.17)下载 `Polaris-1.17.17-120-arm64-release.dmg`，打开后将Polaris.app拖到Applications。不要直接长期运行镜像里的应用，也不要下载Source code ZIP代替安装包。
 - GitHub公开包无需登录即可下载。`.sha256`是可选校验文件，不是运行组件。
 - 已有用户保存任务并正常退出旧版，替换原安装位置的Polaris.app，避免保留多份应用。
 - 当前是ad-hoc签名预览包，尚未完成Apple公证。若系统拦截，请先确认下载来自本仓库，再按macOS“隐私与安全性”的提示处理；不需要关闭整个系统的安全保护。
@@ -111,8 +111,8 @@ Polaris显示在程序坞中，右键图标选择“退出”，也可在Polaris
 
 ## 11. 发布包一致性与反馈
 
-1.17.13安装镜像已检查版本、架构、最低系统和签名；维护本机应用的临时副本经过相同剔除符号与签名处理后，全部39个文件与发布镜像一致。原始开发安装的符号及签名包装可能使哈希不同。真实镜像安装与精确回滚已通过。公开附件已无需登录回下载，SHA-256与上传原件一致；回下载镜像中的39个文件也通过上述比对。在线更新API与真实下载校验通过，完整校验值见本版Release。
+可从本版 Release 下载同名 .sha256 文件，使用 shasum -a 256 -c 加上校验文件名核对下载内容。
 
 不同电脑上的Agent安装、账号、模型权限、macOS版本与系统授权仍需分别配置。反馈问题时请提供Polaris版本／构建号、系统与芯片、所选Agent、复现步骤及提示文字；截图遮盖项目私密信息，不提交API Key、密码或完整聊天记录。
 
-[返回产品页](../README.md) · [本版下载](https://github.com/Arika1415/Polaris-Releases/releases/tag/v1.17.13)
+[返回产品页](../README.md) · [本版下载](https://github.com/Arika1415/Polaris-Releases/releases/tag/v1.17.17)
