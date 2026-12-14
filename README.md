@@ -7,7 +7,9 @@
 
 如果你用 Codex 改代码、让 DeepSeek Harness（DSH）复核结果，最费事的往往是重新解释项目进展。Polaris 把对话、执行过程和成果文件放在同一个项目里。一个 Agent 就能开始工作，也可以让两个 Agent 各自执行任务。
 
-![从桌面悬浮球展开项目面板，再收起继续工作](assets/polaris-expand.gif)
+![点开悬浮球、输入草稿，收起再展开后草稿仍在](assets/polaris-expand.gif?v=workspace-draft)
+
+[播放完整演示（MP4）](assets/polaris-expand.mp4?v=workspace-draft)
 
 ## 第一次使用
 
@@ -32,7 +34,7 @@ Apple Silicon 的 macOS 13 已有实机通过反馈。当前安装包采用 ad-h
 | 检查设计稿或图示 | 点击聊天缩略图放大、缩放或平移，拖动预览标题移动窗口。本地 HTML 图示可直接交互。图片生成取决于 Agent 能力，DSH 的附件支持仍有限制。 |
 | 给不同项目定规矩 | 在规则管理里确认项目目标、人设和要求，聊天记录保留当次使用的规则版本。 |
 
-[悬浮球贴边演示](assets/polaris-drag.mp4) · [聊天图片演示](assets/polaris-chat-images.mp4) · [接棒高清视频](assets/polaris-handoff-files.mp4) · [展开与收起视频](assets/polaris-expand.mp4)。演示录自 1.16.0 的原生界面，使用模拟桌面和示例任务。
+[悬浮球贴边演示](assets/polaris-drag.mp4) · [聊天图片演示](assets/polaris-chat-images.mp4) · [接棒高清视频](assets/polaris-handoff-files.mp4)。演示使用 Polaris 原生界面、模拟桌面与示例任务。[查看素材来源](assets/README.md)。
 
 ## 数据与更新
 
